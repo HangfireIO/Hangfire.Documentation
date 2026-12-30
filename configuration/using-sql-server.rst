@@ -7,6 +7,7 @@ SQL Server is the default storage for Hangfire – it is well known to many .NET
    :class: note
 
    **Microsoft SQL Server 2008R2** (any edition, including LocalDB) and later, **Microsoft SQL Azure**.
+   To check an instance build number (``SELECT @@VERSION``) against Microsoft support dates and cumulative updates, see the `SQL Server version and build lookup <https://quorumproof.com/tools/sql-server-versions/>`_.
 
 Installation
 ------------
